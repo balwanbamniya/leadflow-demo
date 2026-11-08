@@ -1,0 +1,4 @@
+Patil Home Interiors - website review notes (demo)
+1. Add clear call-to-action on the home page.
+2. Compress showroom photos.
+3. Add WhatsApp enquiry button.

@@ -1,0 +1,55 @@
+LeadFlow Commercial License (Single Buyer)
+
+Copyright (c) 2026 Balwan Bamniya. All rights reserved.
+
+This license applies to the LeadFlow source code, documentation and assets
+(the "Software") obtained through a paid purchase from the copyright holder,
+including via Contra, Upwork or a direct sale.
+
+1. GRANT
+   Upon full payment, the copyright holder grants you (the "Buyer") a
+   non-exclusive, non-transferable, perpetual license to:
+   a) use, copy and modify the Software;
+   b) deploy the Software, modified or unmodified, for the Buyer's own
+      business or for one end client of the Buyer per purchased license;
+   c) charge end users for access to the Buyer's deployed application.
+
+2. RESTRICTIONS
+   The Buyer may NOT:
+   a) resell, sublicense, redistribute or publish the Software's source code,
+      in whole or in substantial part, as a template, starter kit, theme,
+      boilerplate or similar product, whether free or paid;
+   b) make the source code publicly available (e.g. a public repository);
+   c) remove or alter this license or copyright notices in the source code.
+
+3. DEMO DATA
+   The "Northstar Client Services" business and all demo people, companies,
+   addresses, phone numbers, tax identifiers and transactions included with
+   the Software are fictional. Any resemblance to real persons or businesses
+   is coincidental.
+
+4. THIRD-PARTY COMPONENTS
+   The Software depends on open-source packages that are licensed under their
+   own terms (see package.json and the respective packages). Third-party
+   services (e.g. Razorpay, Resend, Meta WhatsApp, Cloudinary, OpenAI, Neon)
+   require the Buyer's own accounts and are subject to their providers' terms.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE BUYER IS
+   RESPONSIBLE FOR SECURITY REVIEW, LEGAL/TAX COMPLIANCE AND PRODUCTION
+   CONFIGURATION OF ANY DEPLOYMENT.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. TERMINATION
+   This license terminates automatically if the Buyer breaches any of its
+   terms. On termination the Buyer must stop using and destroy all copies of
+   the Software.
+
+For extended or multi-client licensing, contact the copyright holder through
+the marketplace where the Software was purchased.
